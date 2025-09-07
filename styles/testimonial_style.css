@@ -1,0 +1,153 @@
+/* universal */
+*{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+}
+.sora{
+  font-family: "Sora", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+body{
+    padding: 150px 100px;
+}
+/* header */
+.circle{
+    width: 60px;
+    height: 60px;
+    background-color: #f6c044;
+    border-radius: 50px;
+}
+
+.main{
+    display: flex;
+    gap: 20px;
+}
+.section-1{
+    width: 50%;
+}
+.h1{
+    font-size: 2.5rem;
+    color: #19191c;
+    margin-top: 10px;
+}
+.main-para{
+    font-size: 1.5em;
+    color: #626269;
+    margin-top: 10px;
+    line-height: 35px;
+}
+.lists{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    color: #828387;
+}
+.lis {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  color: #828387;
+}
+
+.check-pic {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.google-div, .meta-div{
+    width: 50%;
+    height: auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0.1px 0.1px 20px 1px rgba(0, 0, 0, 0.05);
+}
+.star-ul{
+    display: flex;
+    gap: 5px;
+}
+.logo
+{
+    display: flex;
+    gap: 20px;
+}
+.user{
+    margin-top: 10px;
+    font-weight: bold;
+}
+.review{
+    margin-top: 10px;
+    font-size: 1rem;
+    line-height: 28px;
+    color: #b1b0b4;
+}
+.section-2{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+
+}
+.main-google{
+    display: flex;
+    justify-content:flex-end;
+}
+.main-meta{
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 40px;
+}
+
+@media screen and (max-width: 640px) {
+    body{
+        margin: 0px;
+        padding: 20px;
+    }
+    .main{
+        display: flex;
+        flex-direction: column;
+    }
+    .section-1, .section-2{
+        width: 100%;
+    }
+    .google-div, .meta-div{
+        width: 100%;
+    }
+    .main-meta{
+        margin-top: 20px;
+    }
+    
+}
+
+@media screen and (min-width: 641px) and (max-width: 1215px) {
+  body {
+    margin: 0px;
+    padding: 20px;
+  }
+
+  .main {
+    flex-direction: column;
+  }
+  .section-1
+  {
+    width: 100%;
+  }
+  .section-2{
+    width: 100%;
+  }
+  .google-div
+  {
+    margin-left: 40%;
+    margin-right: 10%;
+    padding-right: 0px;
+  }
+  .meta-div{
+    margin-left: 10%;
+    margin-right: 40%;
+    padding-right: 0px;
+  }
+}
